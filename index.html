@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PatitasVet - Clínica veterinaria en Miraflores, Lima. Reserva tu cita en línea en menos de 1 minuto con precios claros y horarios disponibles.">
+  <title>PatitasVet | Clínica Veterinaria en Miraflores</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Títulos) e Inter (Cuerpo e interfaz) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos principal (ruta relativa para GitHub Pages) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER FIJO ==================== -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <!-- Logo PatitasVet -->
+      <a href="#inicio" class="logo" aria-label="PatitasVet - Ir al inicio">
+        <span class="logo__icon" aria-hidden="true">🐾</span>
+        <span class="logo__text">Patitas<strong>Vet</strong></span>
+      </a>
+
+      <!-- Navegación Desktop -->
+      <nav class="nav-desktop" aria-label="Menú principal">
+        <ul class="nav-desktop__list">
+          <li><a href="#inicio" class="nav-desktop__link">Inicio</a></li>
+          <li><a href="#servicios" class="nav-desktop__link">Servicios</a></li>
+          <li><a href="#nosotros" class="nav-desktop__link">Nosotros</a></li>
+          <li><a href="#resenas" class="nav-desktop__link">Reseñas</a></li>
+          <li><a href="#contacto" class="nav-desktop__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botón destacado Desktop -->
+      <a href="#reservar" class="btn btn--primary header__cta-desktop">Reservar cita</a>
+
+      <!-- Botón Menú Hamburguesa Móvil -->
+      <button 
+        type="button" 
+        class="menu-toggle" 
+        id="menuToggle" 
+        aria-label="Abrir menú de navegación" 
+        aria-expanded="false" 
+        aria-controls="mobileDrawer">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MENÚ LATERAL MÓVIL (DRAWER) ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil" aria-hidden="true">
+    <div class="mobile-drawer__header">
+      <span class="logo__text">Patitas<strong>Vet</strong></span>
+      <button type="button" class="mobile-drawer__close" id="drawerClose" aria-label="Cerrar menú">×</button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <ul class="mobile-drawer__list">
+        <li><a href="#inicio" class="mobile-drawer__link">Inicio</a></li>
+        <li><a href="#servicios" class="mobile-drawer__link">Servicios</a></li>
+        <li><a href="#nosotros" class="mobile-drawer__link">Nosotros</a></li>
+        <li><a href="#resenas" class="mobile-drawer__link">Reseñas</a></li>
+        <li><a href="#contacto" class="mobile-drawer__link">Contacto</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+  <main>
+
+    <!-- 1. SECCIÓN INICIO (HERO) -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="hero__title--mobile">Cuidamos a tu mascota sin esperas</span>
+            <span class="hero__title--desktop">Cuidamos a tu mejor amigo sin esperas ni llamadas</span>
+          </h1>
+          <p class="hero__subtitle">
+            Agenda tu cita veterinaria en Miraflores en menos de 1 minuto, con precios claros y horarios disponibles hoy mismo.
+          </p>
+          <a href="#reservar" class="btn btn--primary hero__cta">Reservar cita</a>
+        </div>
+
+        <div class="hero__media">
+          <!-- Imagen de mascota feliz en atención veterinaria -->
+          <img 
+            src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80" 
+            alt="Perro feliz mirando a la cámara en la clínica veterinaria PatitasVet" 
+            class="hero__image"
+            width="600"
+            height="450">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECCIÓN SERVICIOS -->
+    <section class="services section--alt" id="servicios">
+      <div class="container">
+        <h2 class="section-title">Nuestros servicios y tarifas</h2>
+
+        <div class="services__grid">
+          <!-- Tarjeta 1: Consulta general -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🩺</div>
+            <h3 class="service-card__title">Consulta general</h3>
+            <p class="service-card__desc">Revisión clínica completa, control de peso y diagnóstico preventivo.</p>
+            <p class="service-card__price">S/60</p>
+            <button 
+              type="button" 
+              class="btn btn--outline service-card__btn" 
+              data-service="Consulta general (S/60)">
+              Reservar
+            </button>
+          </article>
+
+          <!-- Tarjeta 2: Vacunación -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">💉</div>
+            <h3 class="service-card__title">Vacunación</h3>
+            <p class="service-card__desc">Aplicación de vacunas esenciales según edad y esquema de tu mascota.</p>
+            <p class="service-card__price">S/45</p>
+            <button 
+              type="button" 
+              class="btn btn--outline service-card__btn" 
+              data-service="Vacunación (S/45)">
+              Reservar
+            </button>
+          </article>
+
+          <!-- Tarjeta 3: Baño y grooming -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🛁</div>
+            <h3 class="service-card__title">Baño y grooming</h3>
+            <p class="service-card__desc">Baño medicado o estético, corte de uñas y limpieza de oídos.</p>
+            <p class="service-card__price">S/50</p>
+            <button 
+              type="button" 
+              class="btn btn--outline service-card__btn" 
+              data-service="Baño y grooming (S/50)">
+              Reservar
+            </button>
+          </article>
+
+          <!-- Tarjeta 4: Desparasitación -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🛡️</div>
+            <h3 class="service-card__title">Desparasitación</h3>
+            <p class="service-card__desc">Control interno y externo para proteger a tu perro o gato todo el año.</p>
+            <p class="service-card__price">S/35</p>
+            <button 
+              type="button" 
+              class="btn btn--outline service-card__btn" 
+              data-service="Desparasitación (S/35)">
+              Reservar
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN NOSOTROS -->
+    <section class="about" id="nosotros">
+      <div class="container about__grid">
+        <!-- Foto del equipo (se oculta en móvil según arquitectura) -->
+        <div class="about__media">
+          <img 
+            src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=800&q=80" 
+            alt="Equipo de veterinarios de PatitasVet atendiendo a una mascota en Miraflores" 
+            class="about__image"
+            width="600"
+            height="420">
+        </div>
+
+        <div class="about__content">
+          <h2 class="section-title section-title--left">Confianza y trato cercano en Miraflores</h2>
+          <p class="about__text">
+            En PatitasVet sabemos que tu mascota es parte de tu familia. Nuestro equipo médico brinda atención transparente, puntual y sin estrés para perros y gatos.
+          </p>
+
+          <!-- 3 datos clave -->
+          <div class="about__stats">
+            <div class="stat-item">
+              <span class="stat-item__number">+8</span>
+              <span class="stat-item__label">Años de experiencia</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__number">+3,500</span>
+              <span class="stat-item__label">Mascotas atendidas</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__number">3</span>
+              <span class="stat-item__label">Veterinarios</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN RESEÑAS -->
+    <section class="reviews section--alt" id="resenas">
+      <div class="container">
+        <h2 class="section-title">Lo que dicen los dueños de mascotas</h2>
+
+        <!-- En móvil funciona como carrusel deslizable (1 a la vez), en desktop fila de 3 -->
+        <div class="reviews__track" id="reviewsTrack" role="region" aria-label="Testimonios de clientes">
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">"Reservé a las 7 pm saliendo de la oficina y me atendieron puntual. Saber el precio desde la web me dio mucha tranquilidad."</p>
+            <div class="review-card__author">
+              <strong>Camila Mendoza</strong>
+              <span>Dueña de Max (Beagle)</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">"Excelente trato con mis dos gatos. No tuve que esperar horas a que respondan un mensaje para agendar sus vacunas."</p>
+            <div class="review-card__author">
+              <strong>Rodrigo Paredes</strong>
+              <span>Dueño de Luna y Simón</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">"Precios justos y muy buena atención médica en Miraflores. El recordatorio de desparasitación me salvó de olvidarlo."</p>
+            <div class="review-card__author">
+              <strong>Valeria Salazar</strong>
+              <span>Dueña de Rocco (Pug)</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Indicadores de carrusel (visibles solo en móvil) -->
+        <div class="reviews__dots" id="reviewsDots" aria-hidden="true">
+          <button type="button" class="reviews__dot is-active" data-index="0" aria-label="Ver reseña 1"></button>
+          <button type="button" class="reviews__dot" data-index="1" aria-label="Ver reseña 2"></button>
+          <button type="button" class="reviews__dot" data-index="2" aria-label="Ver reseña 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN RESERVAR CITA -->
+    <section class="booking" id="reservar">
+      <div class="container">
+        <h2 class="section-title">Reserva tu cita en línea</h2>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="booking-form__grid">
+            
+            <!-- Columna Izquierda: Datos del dueño y mascota -->
+            <fieldset class="booking-form__col">
+              <legend class="booking-form__legend">1. Datos del dueño y mascota</legend>
+
+              <div class="form-group">
+                <label for="ownerName" class="form-label">Tu nombre completo *</label>
+                <input 
+                  type="text" 
+                  id="ownerName" 
+                  name="ownerName" 
+                  class="form-input" 
+                  placeholder="Ej. Lucía Ramos" 
+                  required>
+                <span class="form-error" id="errorOwnerName" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="ownerPhone" class="form-label">Celular / WhatsApp *</label>
+                <input 
+                  type="tel" 
+                  id="ownerPhone" 
+                  name="ownerPhone" 
+                  class="form-input" 
+                  placeholder="Ej. 987 654 321" 
+                  maxlength="12"
+                  required>
+                <span class="form-error" id="errorOwnerPhone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="petName" class="form-label">Nombre de tu mascota *</label>
+                <input 
+                  type="text" 
+                  id="petName" 
+                  name="petName" 
+                  class="form-input" 
+                  placeholder="Ej. Toby" 
+                  required>
+                <span class="form-error" id="errorPetName" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="petType" class="form-label">Tipo de mascota *</label>
+                <select id="petType" name="petType" class="form-input" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="Perro">Perro</option>
+                  <option value="Gato">Gato</option>
+                </select>
+                <span class="form-error" id="errorPetType" aria-live="polite"></span>
+              </div>
+            </fieldset>
+
+            <!-- Columna Derecha: Servicio, fecha y hora -->
+            <fieldset class="booking-form__col">
+              <legend class="booking-form__legend">2. Servicio, fecha y horario</legend>
+
+              <div class="form-group">
+                <label for="serviceSelect" class="form-label">Servicio requerido *</label>
+                <select id="serviceSelect" name="serviceSelect" class="form-input" required>
+                  <option value="">Elige un servicio</option>
+                  <option value="Consulta general (S/60)">Consulta general — S/60</option>
+                  <option value="Vacunación (S/45)">Vacunación — S/45</option>
+                  <option value="Baño y grooming (S/50)">Baño y grooming — S/50</option>
+                  <option value="Desparasitación (S/35)">Desparasitación — S/35</option>
+                </select>
+                <span class="form-error" id="errorServiceSelect" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="appointmentDate" class="form-label">Fecha de la cita *</label>
+                <input 
+                  type="date" 
+                  id="appointmentDate" 
+                  name="appointmentDate" 
+                  class="form-input" 
+                  required>
+                <span class="form-error" id="errorAppointmentDate" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label" id="timeGroupLabel">Horarios disponibles *</span>
+                <div class="time-slots" role="radiogroup" aria-labelledby="timeGroupLabel" id="timeSlots">
+                  <button type="button" class="time-slot" data-time="09:30 AM">09:30 AM</button>
+                  <button type="button" class="time-slot is-disabled" data-time="11:00 AM" disabled title="Horario ocupado">11:00 AM</button>
+                  <button type="button" class="time-slot" data-time="04:00 PM">04:00 PM</button>
+                  <button type="button" class="time-slot" data-time="06:30 PM">06:30 PM</button>
+                  <button type="button" class="time-slot" data-time="07:30 PM">07:30 PM</button>
+                  <button type="button" class="time-slot" data-time="08:30 PM">08:30 PM</button>
+                </div>
+                <input type="hidden" id="selectedTime" name="selectedTime" required>
+                <span class="form-error" id="errorSelectedTime" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary booking-form__submit">
+                Confirmar reserva
+              </button>
+            </fieldset>
+
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== CONTACTO / FOOTER ==================== -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+      
+      <!-- Columna 1: Ubicación y horario -->
+      <div class="footer__col">
+        <div class="logo footer__logo">
+          <span class="logo__icon" aria-hidden="true">🐾</span>
+          <span class="logo__text">Patitas<strong>Vet</strong></span>
+        </div>
+        <p class="footer__info"><strong>Dirección:</strong> Av. José Larco 742, Miraflores, Lima</p>
+        <p class="footer__info"><strong>Horario:</strong> Lun - Sáb: 9:00 AM – 9:00 PM</p>
+      </div>
+
+      <!-- Columna 2: Contacto directo y redes -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Contacto directo</h3>
+        <p class="footer__info footer__text-desktop">Teléfono: (01) 445-8920</p>
+        <p class="footer__info footer__text-desktop">WhatsApp: +51 987 654 321</p>
+
+        <!-- Botones grandes visibles en móvil -->
+        <div class="footer__mobile-actions">
+          <a href="tel:+5114458920" class="btn btn--outline-light footer__action-btn">📞 Llamar ahora</a>
+          <a href="https://wa.me/51987654321?text=Hola%20PatitasVet,%20tengo%20una%20consulta" target="_blank" rel="noopener noreferrer" class="btn btn--primary footer__action-btn">💬 Escribir por WhatsApp</a>
+        </div>
+
+        <div class="footer__socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de PatitasVet">Instagram</a>
+          <span aria-hidden="true">•</span>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook de PatitasVet">Facebook</a>
+          <span aria-hidden="true">•</span>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok de PatitasVet">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Columna 3: Mapa (Desktop) / Enlace Google Maps (Móvil) -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Cómo llegar</h3>
+        
+        <!-- Mapa embebido solo visible en Desktop -->
+        <div class="footer__map-wrapper">
+          <iframe 
+            title="Mapa de ubicación de PatitasVet en Miraflores, Lima"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-77.0325%2C-12.1245%2C-77.0265%2C-12.1195&layer=mapnik&marker=-12.1219%2C-77.0295" 
+            class="footer__map"
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <!-- Enlace externo visible en Móvil -->
+        <a 
+          href="https://maps.google.com/?q=Av.+Jose+Larco+742,+Miraflores,+Lima" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="footer__maps-link">
+          📍 Ver en Google Maps
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2026 PatitasVet Miraflores. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE FIJO INFERIOR (SOLO MÓVIL) ==================== -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="#reservar" class="btn btn--primary floating-cta__btn">Reservar cita</a>
+  </div>
+
+  <!-- ==================== MODAL DE CONFIRMACIÓN ==================== -->
+  <div class="modal-backdrop" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal">
+      <div class="modal__icon" aria-hidden="true">✓</div>
+      <h3 class="modal__title" id="modalTitle">¡Cita reservada con éxito!</h3>
+      <p class="modal__subtitle">Hemos registrado tu solicitud en nuestro sistema. Aquí tienes el resumen:</p>
+
+      <!-- Resumen dinámico generado por JS -->
+      <div class="modal__summary" id="modalSummary"></div>
+
+      <!-- Checkbox para resolver el dolor post-servicio (olvidar vacunas/citas) -->
+      <label class="modal__reminder">
+        <input type="checkbox" id="reminderCheckbox" checked>
+        <span>Quiero recibir recordatorio por WhatsApp</span>
+      </label>
+      <p class="modal__reminder-feedback" id="reminderFeedback">
+        Recordatorio activado para la cita y próxima vacuna de tu mascota.
+      </p>
+
+      <button type="button" class="btn btn--primary modal__close-btn" id="closeModalBtn">
+        Entendido
+      </button>
+    </div>
+  </div>
+
+  <!-- Script principal (ruta relativa) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
